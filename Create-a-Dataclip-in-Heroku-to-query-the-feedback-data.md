@@ -11,3 +11,5 @@
 8. Click Save & Run. You should see data for the adjudicators similar to the image below.
 
 ![image](https://user-images.githubusercontent.com/15704399/172013358-f720fe06-cd86-404d-9c17-b834e60150cb.png)
+
+Now, you can continue to [[Analyze feedback data in Excel using Power Query]]
