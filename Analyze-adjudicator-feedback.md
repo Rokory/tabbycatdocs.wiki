@@ -11,6 +11,8 @@ This is the preferred way of analyzing the data.
 
 You must have a current version of Excel supporting Power Query.
 
+## Instructions
+
 [[Using the API and Power Query to analyze adjudicator feedback]]
 
 # Using Heroku Powerclip and Power Query
@@ -20,6 +22,8 @@ Use this method, if you are unable to access the APi directly. This could be the
 ## Prerequisites
 
 This guide assumes that your Tabbycat instance runs in Heroku. You need a current version of Microsoft Excel supporting Power Query.
+
+## Instructions
 
 1. [[Create a Dataclip in Heroku to query the feedback data]]
 2. [[Analyze feedback data in Excel using Power Query]]
