@@ -1,6 +1,6 @@
 # Connect Excel with the Tabbycat API
 
-1. Download and open the [Excel file](https://github.com/Rokory/tabbycatdocs/blob/main/queries/Adjudicator%20Feedback%20Analysis.xlsx).
+1. Download and open the [Excel file](https://github.com/Rokory/tabbycatdocs/blob/main/queries/Tabbycat%20Adjudicator%20Feedback%20Analysis.xlsx).
 2. If prompted, **Activate content**.
 3. In the dialog **Auf Webinhalt zugreifen**, on the left-hand side, click **Anonym** and **Verbinden**.
 
